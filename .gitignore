@@ -1,5 +1,4 @@
 # vscode
-.vscode
 
 # hardhat
 artifacts
@@ -11,7 +10,6 @@ coverage.json
 typechain
 
 # don't push the environment vars!
-.env
 
 # Built application files
 .DS*
@@ -101,3 +99,4 @@ lint/tmp/
 gas-report.txt
 
 contracts/test/fuzzing/crytic-export
+config.bat
